@@ -1,0 +1,2 @@
+# Block all direct access to uploads folder
+Require all denied
